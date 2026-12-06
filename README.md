@@ -2,7 +2,7 @@
 
 Software engineer in Buenos Aires, working across backend, infrastructure and product. My background is in telecommunications, so I'm comfortable from the network up to the UI.
 
-**Now:** leading customer support at [El Dorado](https://github.com/eldoradoio), a crypto fintech, where I build AI automation and internal tooling. Before that I was a backend developer on the same team.
+**Now:** Software Engineer at [El Dorado](https://github.com/eldoradoio), a crypto fintech, where I build AI automation and internal tooling. I also lead the customer support team.
 
 ## Selected work
 
